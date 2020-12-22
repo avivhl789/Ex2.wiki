@@ -52,7 +52,7 @@ The PathHelper is a class that contains:
 * The total cost of traversing said path.
 * The Pokémon to whom the path leads.
 
-During the initiation of the game, the starting places of the agents are assigned as so each agent starts next to each Pokémon using the `AgentsSetStartPlace(game_service game)` function.
+During the initiation of the game, the starting places of the agents are assigned as so each agent starts next to each Pokémon using a private function.
 
 Once we finish reconstruction the graph and starting up the algorithm with said graph, we run Dijkstra's algorithm from every node to every node in order to map out the entire graph, which is then stored in the double nested hashmap.
 
