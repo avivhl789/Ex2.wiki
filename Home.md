@@ -19,6 +19,9 @@ The project tries to solve the a simplified version of the Traveling Salesman Pr
 ## Links that may provide context for the project:
 ***
 [Travelling Salesman Problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
+
 [Dijkstra's Algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
+
 [Breadth-First Search](https://en.wikipedia.org/wiki/Breadth-first_search)
+
 [Directed Weighted Graphs](https://en.wikipedia.org/wiki/Directed_graph)
