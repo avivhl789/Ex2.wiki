@@ -1,4 +1,4 @@
-One the agents ate the first round of Pokémons, we use the `move()` function to move them to their next target.
+Once the agents ate the first round of Pokémons, we use the `move()` function to move them to their next target.
 However, the method of assigning the agent what should be his next Pokémon, is running on a list of Pokémons and comparing where the agent is as a starting node and the source node of the Pokémon against the double nested hashmap.
 
 Once we know what the path our agent needs to take, we then set his next node using the `nextNode(CL_Agent ag)` to set the next node the agent needs to go to and then we use the `chooseNextEdge(int agent_id, int dest)` function to get the agent ready to move the next time the `moveAgants(game_service game, directed_weighted_graph gg)` is called in order to move the agents.
